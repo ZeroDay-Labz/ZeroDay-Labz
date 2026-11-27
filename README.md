@@ -1,6 +1,6 @@
 <!-- Profile README for github.com/ZeroDay-Labz -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF5E5B,33:FFBC00,66:1D99F3,100:0d1117&height=240&section=header&text=ZERODAY-LABZ&fontSize=68&fontColor=ffffff&fontAlignY=35&animation=fadeIn&desc=linux%20first%20%C2%B7%20mostly%20rust%20%C2%B7%20open%20source&descSize=16&descAlignY=58&descColor=f3f4f6" width="100%" alt="ZeroDay-Labz" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF5E5B,33:FFBC00,66:1D99F3,100:0d1117&height=240&section=header&text=ZERODAY-LABZ&fontSize=68&fontColor=ffffff&fontAlignY=35&animation=fadeIn&desc=research%20and%20production%20github%20%C2%B7%20linux%20first%20%C2%B7%20mostly%20rust&descSize=16&descAlignY=58&descColor=f3f4f6" width="100%" alt="ZeroDay-Labz" />
 
 <div align="center">
 
@@ -17,39 +17,30 @@
 <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
 <img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white">
 
-<br/><br/>
-
-<a href="https://github.com/ZeroDay-Labz">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1600&color=FF5E5B&center=true&vCenter=true&width=720&lines=understand+how+things+actually+work;build+the+tools+they+should+have+shipped;ship+it+·+document+it+·+nothing+phones+home" alt="typing" />
-</a>
-
 </div>
 
 <br/>
 
 ```sh
 $ whoami
-────────────────────────────────────────────────────────────────────
-ZeroDay-Labz — an independent studio shipping Linux tools,
-reverse-engineering work, and practical security research.
+───────────────────────────────────────────────────────────────────
+ZeroDay-Labz is an independent studio. I write production Linux
+tools and I do security research. Both ship here.
 
-17 public repos · Rust first · PipeWire / Wayland / KDE native.
+17 public repos, Rust first, PipeWire / Wayland / KDE native.
 Nothing phones home. No telemetry, no accounts, no license servers.
 
-$ ls ./flagships/
-linkshot    voice-changer    Shrike    driftwave    OxideSip    Re-Code
+$ ls ./production/
+linkshot    voice-changer    driftwave    OxideSip    ultimate-soundboard
+Shrike      Re-Code          ferromix2    ZDL-Echo    discord-piper-fedora
 
 $ ls ./research/
-orbi960-research    tegra-fuzz    kryptos-k4
-
-$ cat ./principles.txt
-build to understand · test assumptions · reproduce or it didn't happen
-document the find · ship it as a usable thing · nothing phones home
+orbi960-research    tegra-fuzz    kryptos-k4    shadowgrav
 ```
 
 <br/>
 
-## &nbsp;⚡&nbsp; Flagships
+## &nbsp;⚙️&nbsp; Production
 
 <table>
 
@@ -58,71 +49,39 @@ document the find · ship it as a usable thing · nothing phones home
 
 ### 🖼️&nbsp;&nbsp;[linkshot](https://github.com/ZeroDay-Labz/linkshot)
 
-Free open-source **Snagit alternative** for Linux and Windows. Scrolling capture, screen recorder (GIF/MP4 with mic, system audio, webcam), OCR text grab, vector editor. Wayland, X11, KDE native.
+Free, open source Snagit alternative for Linux and Windows. Scrolling capture, screen recorder (GIF/MP4 with mic, system audio, webcam), OCR text grab, vector editor. Wayland, X11, KDE native. Packaged `.deb`, `.rpm`, Flatpak and a single-file Windows `.exe` on every tag.
 
 <img src="https://img.shields.io/github/v/release/ZeroDay-Labz/linkshot?include_prereleases&label=release&color=FF5E5B" alt="release"/> <img src="https://img.shields.io/github/last-commit/ZeroDay-Labz/linkshot?color=24292e&label=last%20commit" alt="last commit"/> <img src="https://img.shields.io/github/stars/ZeroDay-Labz/linkshot?color=FFBC00&label=%E2%98%85" alt="stars"/>
-
-<details>
-<summary>What's inside</summary>
-<br>
-
-Region / window / scrolling / long-page capture. Screen recorder with mic, system audio, cursor and webcam overlay, exporting to GIF or MP4. Built-in OCR text grab. Lightweight vector editor for annotating shots. Bundles `ffmpeg` and `tesseract` so it works on a clean install. Packaged as `.deb`, `.rpm`, Flatpak and a Windows single-file exe via GitHub Actions on each tag.
-
-</details>
 
 </td>
 <td width="50%" valign="top">
 
 ### 🎙️&nbsp;&nbsp;[voice-changer](https://github.com/ZeroDay-Labz/voice-changer)
 
-Realtime **voice changer for Linux**: natural pitch shifting, effects, presets, local AI voices. Ships as both a PipeWire virtual microphone and a CLAP plugin.
+Realtime voice changer for Linux. Natural pitch shifting, effects, presets, local AI voices via ONNX (ROCm / CUDA / CPU). Ships as both a PipeWire virtual microphone and a CLAP plugin. Session-bus D-Bus API on Linux, named pipe CLI on Windows. Nothing leaves the machine.
 
 <img src="https://img.shields.io/github/v/release/ZeroDay-Labz/voice-changer?include_prereleases&label=release&color=FF5E5B" alt="release"/> <img src="https://img.shields.io/github/last-commit/ZeroDay-Labz/voice-changer?color=24292e&label=last%20commit" alt="last commit"/> <img src="https://img.shields.io/github/stars/ZeroDay-Labz/voice-changer?color=FFBC00&label=%E2%98%85" alt="stars"/>
-
-<details>
-<summary>What's inside</summary>
-<br>
-
-Mono 48 kHz pipeline, PipeWire virtual microphone on Linux and native in/out on Windows. CLAP plugin for DAW use (nice-plug), optional VST3. Local AI voices via ONNX Runtime (ROCm / CUDA / CPU) &mdash; nothing leaves the machine. D-Bus `org.voicechanger.Control` on Linux, named-pipe CLI on Windows. Self-test loads the engine against a tiny built-in model to verify GPU paths without recording voice.
-
-</details>
 
 </td>
 </tr>
 
 <tr>
-<td width="50%" valign="top">
-
-### 🧪&nbsp;&nbsp;[Shrike](https://github.com/ZeroDay-Labz/Shrike)
-
-Clean-room **web security testing suite** in Rust. Intercepting HTTPS proxy, Repeater, Intruder, JWT tools, bundled Chromium. Addon system runs Burp BApps (Java + Python) next to native plugins.
-
-<img src="https://img.shields.io/github/v/release/ZeroDay-Labz/Shrike?include_prereleases&label=release&color=FF5E5B" alt="release"/> <img src="https://img.shields.io/github/last-commit/ZeroDay-Labz/Shrike?color=24292e&label=last%20commit" alt="last commit"/> <img src="https://img.shields.io/github/stars/ZeroDay-Labz/Shrike?color=FFBC00&label=%E2%98%85" alt="stars"/>
-
-<details>
-<summary>What's inside</summary>
-<br>
-
-Full MITM HTTPS proxy with Repeater and Intruder. Content and hidden-parameter discovery, templated vulnerability scanner. JWT editor, out-of-band OAST interaction server. Bundled Chromium for authenticated crawls. Loads Burp BApp JARs and Jython BApps natively &mdash; your existing extensions keep working.
-
-</details>
-
-</td>
 <td width="50%" valign="top">
 
 ### 🌊&nbsp;&nbsp;[driftwave](https://github.com/ZeroDay-Labz/driftwave)
 
-Stream SoundCloud **in your terminal**. Genres, lyrics that follow the song, live visualizer, media keys. No account needed.
+Stream SoundCloud in your terminal. Search by words, `#genre`, or paste a URL. LRCLIB lyrics that follow the song with per-track offset editing, live spectrum visualizer, album art in terminals that support graphics (kitty, WezTerm, Konsole), media keys via MPRIS. No account.
 
 <img src="https://img.shields.io/github/v/release/ZeroDay-Labz/driftwave?include_prereleases&label=release&color=FF5E5B" alt="release"/> <img src="https://img.shields.io/github/last-commit/ZeroDay-Labz/driftwave?color=24292e&label=last%20commit" alt="last commit"/> <img src="https://img.shields.io/github/stars/ZeroDay-Labz/driftwave?color=FFBC00&label=%E2%98%85" alt="stars"/>
 
-<details>
-<summary>What's inside</summary>
-<br>
+</td>
+<td width="50%" valign="top">
 
-Search by words, `#genre`, or paste a SoundCloud URL. LRCLIB-synced lyrics with per-track offset / anchor editing. Live spectrum visualizer in the TUI. Album art in terminals that support graphics (kitty, WezTerm, Konsole). Media-key integration via MPRIS. Shipped as `.deb`, `.rpm`, Flatpak.
+### ☎️&nbsp;&nbsp;[OxideSip](https://github.com/ZeroDay-Labz/OxideSip)
 
-</details>
+SIP softphone for Linux, built around how call workflows actually run. PipeWire native routing, multi account, per line taps, a secondary stream other apps (e.g. Discord) can mix into. Opt in echo cancellation, STUN based address hinting, blind transfer, hold, mute. Flatpak + native packages.
+
+<img src="https://img.shields.io/github/v/release/ZeroDay-Labz/OxideSip?include_prereleases&label=release&color=FF5E5B" alt="release"/> <img src="https://img.shields.io/github/last-commit/ZeroDay-Labz/OxideSip?color=24292e&label=last%20commit" alt="last commit"/> <img src="https://img.shields.io/github/stars/ZeroDay-Labz/OxideSip?color=FFBC00&label=%E2%98%85" alt="stars"/>
 
 </td>
 </tr>
@@ -130,105 +89,163 @@ Search by words, `#genre`, or paste a SoundCloud URL. LRCLIB-synced lyrics with 
 <tr>
 <td width="50%" valign="top">
 
-### ☎️&nbsp;&nbsp;[OxideSip](https://github.com/ZeroDay-Labz/OxideSip)
+### 🤖&nbsp;&nbsp;[Re-Code](https://github.com/ZeroDay-Labz/Re-Code)
 
-**SIP softphone** for Linux, built around how call workflows actually run &mdash; PipeWire-native routing, per-line taps, scriptable patchbay, Discord / mic / call all speaking the same graph.
+Terminal native AI coding agent for your own machine. Local models first (Ollama by default), per tool approvals and a bubblewrap sandbox, undo and rewind on sessions, MCP (including stdio servers under the sandbox), skills and plugins from the hubs you know. Honest model facts: context, tools and vision are shown as *declared* until tested live.
 
-<img src="https://img.shields.io/github/v/release/ZeroDay-Labz/OxideSip?include_prereleases&label=release&color=FF5E5B" alt="release"/> <img src="https://img.shields.io/github/last-commit/ZeroDay-Labz/OxideSip?color=24292e&label=last%20commit" alt="last commit"/> <img src="https://img.shields.io/github/stars/ZeroDay-Labz/OxideSip?color=FFBC00&label=%E2%98%85" alt="stars"/>
-
-<details>
-<summary>What's inside</summary>
-<br>
-
-iced UI, `rsipstack` under the hood, PipeWire for all audio. Multi-account / multi-line, per-line secondary stream that other apps (e.g. Discord) can mix into. Opt-in echo cancellation via PipeWire's module. STUN-based public address hinting. Blind transfer, hold, mute. Flatpak + native packages.
-
-</details>
+<img src="https://img.shields.io/github/v/release/ZeroDay-Labz/Re-Code?include_prereleases&label=release&color=FF5E5B" alt="release"/> <img src="https://img.shields.io/github/last-commit/ZeroDay-Labz/Re-Code?color=24292e&label=last%20commit" alt="last commit"/> <img src="https://img.shields.io/github/stars/ZeroDay-Labz/Re-Code?color=FFBC00&label=%E2%98%85" alt="stars"/>
 
 </td>
 <td width="50%" valign="top">
 
-### 🤖&nbsp;&nbsp;[Re-Code](https://github.com/ZeroDay-Labz/Re-Code)
+### 🎛️&nbsp;&nbsp;[ultimate-soundboard](https://github.com/ZeroDay-Labz/ultimate-soundboard)
 
-Terminal-native **AI coding agent for your own machine**: local models first, approvals + sandbox, MCP, skills and plugins from the hubs you already know.
+A soundboard you fill by drag and drop. Sound files, folders, `.zip` packs, and legacy Flash `.swf` boards (the file is never run, sounds are pulled out of it). Share boards as a `.zip`, clone realmofdarkness.net boards, play into Discord. Rust + egui.
 
-<img src="https://img.shields.io/github/v/release/ZeroDay-Labz/Re-Code?include_prereleases&label=release&color=FF5E5B" alt="release"/> <img src="https://img.shields.io/github/last-commit/ZeroDay-Labz/Re-Code?color=24292e&label=last%20commit" alt="last commit"/> <img src="https://img.shields.io/github/stars/ZeroDay-Labz/Re-Code?color=FFBC00&label=%E2%98%85" alt="stars"/>
-
-<details>
-<summary>What's inside</summary>
-<br>
-
-Full agent loop with per-tool approvals and a bubblewrap sandbox. Undo / rewind on sessions. MCP support (including stdio servers under bubblewrap). Imports OpenCode configs. Honest model facts &mdash; context, tools, vision and thinking are shown as *declared* until live-tested. Local Ollama is the default; cloud providers plug in behind an adapter.
-
-</details>
+<img src="https://img.shields.io/github/v/release/ZeroDay-Labz/ultimate-soundboard?include_prereleases&label=release&color=FF5E5B" alt="release"/> <img src="https://img.shields.io/github/last-commit/ZeroDay-Labz/ultimate-soundboard?color=24292e&label=last%20commit" alt="last commit"/> <img src="https://img.shields.io/github/stars/ZeroDay-Labz/ultimate-soundboard?color=FFBC00&label=%E2%98%85" alt="stars"/>
 
 </td>
 </tr>
 
 </table>
 
-## &nbsp;🗺️&nbsp; The ecosystem
+## &nbsp;🔬&nbsp; Research
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{
-  'primaryColor':'#0d1117',
-  'primaryTextColor':'#e6edf3',
-  'primaryBorderColor':'#FF5E5B',
-  'lineColor':'#9ca3af',
-  'clusterBkg':'#161b22',
-  'clusterBorder':'#30363d',
-  'fontFamily':'ui-sans-serif, system-ui, -apple-system, Segoe UI'
-}}}%%
-flowchart LR
-  classDef audio fill:#1D99F3,stroke:#0ea5e9,color:#0d1117,font-weight:bold
-  classDef dev   fill:#FFBC00,stroke:#eab308,color:#0d1117,font-weight:bold
-  classDef sec   fill:#FF5E5B,stroke:#ef4444,color:#0d1117,font-weight:bold
-  classDef sci   fill:#a855f7,stroke:#9333ea,color:#0d1117,font-weight:bold
+<table>
 
-  subgraph AUDIO["🎧 Linux audio stack"]
-    VC[voice-changer]:::audio
-    OS[OxideSip]:::audio
-    DW[driftwave]:::audio
-    US[ultimate-soundboard]:::audio
-    FM[ferromix2]:::audio
-    DP[discord-piper-fedora]:::audio
-  end
-  subgraph DEV["🛠️ Developer tools"]
-    LS[linkshot]:::dev
-    RC[Re-Code]:::dev
-  end
-  subgraph SEC["🔐 Security research"]
-    SH[Shrike]:::sec
-    OB[orbi960-research]:::sec
-    TF[tegra-fuzz]:::sec
-    ZE[ZDL-Echo]:::sec
-    KK[kryptos-k4]:::sec
-  end
-  subgraph SCI["🔬 Experimental"]
-    SG[shadowgrav]:::sci
-  end
+<tr>
+<td width="50%" valign="top">
 
-  VC-.-OS
-  OS-.-DW
-  OS-.-DP
-  FM-.-VC
-  LS===RC
-  SH-.-OB
-  SH-.-TF
-```
+### 🧪&nbsp;&nbsp;[Shrike](https://github.com/ZeroDay-Labz/Shrike)
 
-## &nbsp;📡&nbsp; Research
+Clean room web security testing suite in Rust. Intercepting HTTPS proxy, Repeater, Intruder, JWT tools, bundled Chromium. Addon system loads Burp BApps (Java + Jython) next to native plugins so existing extensions keep working. Content and hidden parameter discovery, templated vulnerability scanner, OAST interaction server.
 
-- **[orbi960-research](https://github.com/ZeroDay-Labz/orbi960-research)** &mdash; Evidence-graded NETGEAR Orbi RBRE960 / RBSE960 (Qualcomm IPQ807x) owner-authorized root access and firmware analysis
-- **[tegra-fuzz](https://github.com/ZeroDay-Labz/tegra-fuzz)** &mdash; Tegra X1 / Nintendo Switch RCM USB fuzzer, WiFi/HTTP exploit development
-- **[kryptos-k4](https://github.com/ZeroDay-Labz/kryptos-k4)** &mdash; Approaches to the Kryptos K4 cipher
+<img src="https://img.shields.io/github/v/release/ZeroDay-Labz/Shrike?include_prereleases&label=release&color=FF5E5B" alt="release"/> <img src="https://img.shields.io/github/last-commit/ZeroDay-Labz/Shrike?color=24292e&label=last%20commit" alt="last commit"/> <img src="https://img.shields.io/github/stars/ZeroDay-Labz/Shrike?color=FFBC00&label=%E2%98%85" alt="stars"/>
+<br/>
+<img alt="target: web" src="https://img.shields.io/badge/target-web_apps-1D99F3?style=flat"/> <img alt="scope: MITM" src="https://img.shields.io/badge/scope-MITM_%2F_fuzzing-7c3aed?style=flat"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 📡&nbsp;&nbsp;[orbi960-research](https://github.com/ZeroDay-Labz/orbi960-research)
+
+Evidence graded NETGEAR Orbi RBRE960 / RBSE960 security research on the Qualcomm IPQ807x platform. Owner authorized root access, firmware extraction, boot chain analysis. Findings are written to stand up to a careful re read, with reproducible setup and artifacts.
+
+<img src="https://img.shields.io/github/last-commit/ZeroDay-Labz/orbi960-research?color=24292e&label=last%20commit" alt="last commit"/> <img src="https://img.shields.io/github/stars/ZeroDay-Labz/orbi960-research?color=FFBC00&label=%E2%98%85" alt="stars"/>
+<br/>
+<img alt="target: router" src="https://img.shields.io/badge/target-router_firmware-1D99F3?style=flat"/> <img alt="scope: RE" src="https://img.shields.io/badge/scope-reverse_engineering-7c3aed?style=flat"/>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🎮&nbsp;&nbsp;[tegra-fuzz](https://github.com/ZeroDay-Labz/tegra-fuzz)
+
+Tegra X1 / Nintendo Switch security research. RCM USB fuzzer, WiFi and HTTP exploit development, binary analysis for owner authorized hardware research. Targets the attack surfaces the console actually exposes.
+
+<img src="https://img.shields.io/github/last-commit/ZeroDay-Labz/tegra-fuzz?color=24292e&label=last%20commit" alt="last commit"/> <img src="https://img.shields.io/github/stars/ZeroDay-Labz/tegra-fuzz?color=FFBC00&label=%E2%98%85" alt="stars"/>
+<br/>
+<img alt="target: console" src="https://img.shields.io/badge/target-game_console-1D99F3?style=flat"/> <img alt="scope: fuzz+RE" src="https://img.shields.io/badge/scope-fuzzing_%2F_RE-7c3aed?style=flat"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 🔑&nbsp;&nbsp;[kryptos-k4](https://github.com/ZeroDay-Labz/kryptos-k4)
+
+Approaches to the Kryptos K4 cipher. Scripted attacks, keyword searches, frequency analysis, notes on candidate cribs. An ongoing puzzle box more than an exploit, but the same tooling pattern as the rest of the research shelf.
+
+<img src="https://img.shields.io/github/last-commit/ZeroDay-Labz/kryptos-k4?color=24292e&label=last%20commit" alt="last commit"/> <img src="https://img.shields.io/github/stars/ZeroDay-Labz/kryptos-k4?color=FFBC00&label=%E2%98%85" alt="stars"/>
+<br/>
+<img alt="target: cipher" src="https://img.shields.io/badge/target-classical_cipher-1D99F3?style=flat"/> <img alt="scope: cryptanalysis" src="https://img.shields.io/badge/scope-cryptanalysis-7c3aed?style=flat"/>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 📞&nbsp;&nbsp;[ZDL-Echo](https://github.com/ZeroDay-Labz/ZDL-Echo)
+
+DTMF, MF (R1) and SF telecom signaling toolkit. Tone generator, decoder, oscilloscope. Built for authorized telecom research and reproducing old in band signaling conditions.
+
+<img src="https://img.shields.io/github/last-commit/ZeroDay-Labz/ZDL-Echo?color=24292e&label=last%20commit" alt="last commit"/> <img src="https://img.shields.io/github/stars/ZeroDay-Labz/ZDL-Echo?color=FFBC00&label=%E2%98%85" alt="stars"/>
+<br/>
+<img alt="target: telecom" src="https://img.shields.io/badge/target-telecom-1D99F3?style=flat"/> <img alt="scope: signaling" src="https://img.shields.io/badge/scope-signaling-7c3aed?style=flat"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 🌌&nbsp;&nbsp;[shadowgrav](https://github.com/ZeroDay-Labz/shadowgrav)
+
+Parallelized O(n²) N body gravity simulator in Rust. Side by side Newton, MOND and NFW models, plus a few fictional dark matter ones for stress testing analysis tooling. More of a curiosity than a research claim, but it earns its place.
+
+<img src="https://img.shields.io/github/last-commit/ZeroDay-Labz/shadowgrav?color=24292e&label=last%20commit" alt="last commit"/> <img src="https://img.shields.io/github/stars/ZeroDay-Labz/shadowgrav?color=FFBC00&label=%E2%98%85" alt="stars"/>
+<br/>
+<img alt="target: physics" src="https://img.shields.io/badge/target-N_body_sim-1D99F3?style=flat"/> <img alt="scope: experiment" src="https://img.shields.io/badge/scope-experimental-7c3aed?style=flat"/>
+
+</td>
+</tr>
+
+</table>
 
 ## &nbsp;📦&nbsp; Also around here
 
-- **[ultimate-soundboard](https://github.com/ZeroDay-Labz/ultimate-soundboard)** &mdash; drag-and-drop soundboard that rips sounds out of legacy Flash `.swf` boards (the file is never run)
-- **[ZDL-Echo](https://github.com/ZeroDay-Labz/ZDL-Echo)** &mdash; DTMF, MF (R1) and SF telecom signaling toolkit
-- **[shadowgrav](https://github.com/ZeroDay-Labz/shadowgrav)** &mdash; parallelized O(n&sup2;) N-body gravity sim comparing Newton / MOND / NFW and fictional dark-matter models
-- **[discord-piper-fedora](https://github.com/ZeroDay-Labz/discord-piper-fedora)** &mdash; wire Discord TTS to Piper neural TTS via Speech Dispatcher
-- **[ferromix2](https://github.com/ZeroDay-Labz/ferromix2)** &mdash; virtual mixer for PipeWire / WirePlumber
+A few smaller things that live in the same ecosystem.
+
+- [discord-piper-fedora](https://github.com/ZeroDay-Labz/discord-piper-fedora), wires Discord TTS to Piper neural voices via Speech Dispatcher on Fedora
+- [ferromix2](https://github.com/ZeroDay-Labz/ferromix2), virtual mixer for PipeWire / WirePlumber
+
+## &nbsp;🗺️&nbsp; Projects at a glance
+
+<table>
+<tr>
+
+<td width="25%" valign="top" align="center">
+
+#### 🎧 Linux audio
+
+[voice-changer](https://github.com/ZeroDay-Labz/voice-changer)<br/>
+[OxideSip](https://github.com/ZeroDay-Labz/OxideSip)<br/>
+[driftwave](https://github.com/ZeroDay-Labz/driftwave)<br/>
+[ultimate-soundboard](https://github.com/ZeroDay-Labz/ultimate-soundboard)<br/>
+[ferromix2](https://github.com/ZeroDay-Labz/ferromix2)<br/>
+[discord-piper-fedora](https://github.com/ZeroDay-Labz/discord-piper-fedora)
+
+</td>
+
+<td width="25%" valign="top" align="center">
+
+#### 🛠️ Dev tools
+
+[linkshot](https://github.com/ZeroDay-Labz/linkshot)<br/>
+[Re-Code](https://github.com/ZeroDay-Labz/Re-Code)
+
+</td>
+
+<td width="25%" valign="top" align="center">
+
+#### 🔐 Security
+
+[Shrike](https://github.com/ZeroDay-Labz/Shrike)<br/>
+[orbi960-research](https://github.com/ZeroDay-Labz/orbi960-research)<br/>
+[tegra-fuzz](https://github.com/ZeroDay-Labz/tegra-fuzz)<br/>
+[ZDL-Echo](https://github.com/ZeroDay-Labz/ZDL-Echo)<br/>
+[kryptos-k4](https://github.com/ZeroDay-Labz/kryptos-k4)
+
+</td>
+
+<td width="25%" valign="top" align="center">
+
+#### 🔬 Experimental
+
+[shadowgrav](https://github.com/ZeroDay-Labz/shadowgrav)
+
+</td>
+
+</tr>
+</table>
 
 ## &nbsp;📓&nbsp; Lab notes
 <!--START_SECTION:activity-->
@@ -240,14 +257,11 @@ flowchart LR
 <p align="center">
   <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ZeroDay-Labz&show_icons=true&hide=issues&theme=github_dark&bg_color=0d1117&title_color=FF5E5B&icon_color=FFBC00&text_color=e6edf3&border_color=1f2937&count_private=false&hide_rank=true"/>
   <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZeroDay-Labz&layout=compact&langs_count=8&theme=github_dark&bg_color=0d1117&title_color=FF5E5B&text_color=e6edf3&border_color=1f2937"/>
-</p>
-
-<p align="center">
   <img height="165" alt="Streak" src="https://streak-stats.demolab.com?user=ZeroDay-Labz&theme=github-dark-blue&background=0D1117&border=1f2937&stroke=FF5E5B&ring=FF5E5B&fire=FFBC00&currStreakLabel=FF5E5B&sideLabels=e6edf3&dates=9ca3af"/>
 </p>
 
 <p align="center">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/ZeroDay-Labz/ZeroDay-Labz/output/snake-dark.svg"/>
+  <img alt="3D contribution calendar" src="./profile-3d-contrib/profile-night-rainbow.svg"/>
 </p>
 
 ## &nbsp;🧱&nbsp; Stack
@@ -273,7 +287,7 @@ flowchart LR
 
 <div align="center">
 
-If one of these projects saved you time or you'd like to see the next one land, a one-time or monthly tip on Ko-fi goes directly into hardware, infrastructure, and the hours to ship it.
+If one of these projects saved you time or you'd like to see the next one land, a one time or monthly tip on Ko-fi goes directly into hardware, infrastructure, and the hours to ship it.
 
 <br/>
 
