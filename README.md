@@ -22,33 +22,24 @@
 
 <br/><br/>
 
-<a href="https://github.com/ZeroDay-Labz"><img alt="typing tagline" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1500&color=FF5E5B&center=true&vCenter=true&width=720&lines=understand+how+things+actually+work;build+the+tools+they+should+ship;document+it%2C+ship+it%2C+no+telemetry" /></a>
+<a href="https://github.com/ZeroDay-Labz"><img alt="typing tagline" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=FF5E5B&center=true&vCenter=true&width=720&lines=understand+how+things+actually+work;build+the+tools+they+should+ship;reverse+what+they+won%27t+document;ship+it%2C+document+it%2C+no+telemetry" /></a>
 
 </div>
 
 <br/>
 
-```sh
-echo@zeroday-labz
-───────────────────────────────────────────────────
-                                    OS:         Linux (Fedora, KDE Plasma on Wayland)
-                   _wg@ga_          Shell:      rust
-                _*S@@@@@@$g*_       Packages:   17 public repos
-             y*Dg@R$@@@@@$@@gDa_    Focus:      production tools + security research
-          ,g$g@@A@@@@@@@@@A7R@@$@=_ Runtime:    pipewire, wayland, kde
-      _.gR@@@R@~ W$@@@@@@@F`'@R@@@$ Build:      cargo, ffmpeg, tesseract, bubblewrap
-   _-ga@@@K_g@@.4@$y_Z~` ~TY $@gwH@ Research:   ghidra, gdb, binwalk, rizin
- -,aB@@@@My@@@@ ,_"`~F~=-.x@ A@@@WH Boundaries: owner-authorized hardware only
-   "4$FF$ M@@@@,``  aggg   `_@@@@E  Telemetry:  none
-    "=2T_@ "F#A#* y ~==F _ =@#@R~.j Accounts:   none
-       ' ~^===  ysF   a  7ay, ==o^T License srv: none
-             a4F~`` y ^y  `~PHa,    Uptime:     since 2026-07-18
-            `~.   :z"  `%    , '    Status:     shipping
-              `'  ''..'. '  ~
-                    `'`
-```
+<div align="center">
+<table>
+<tr>
+<td valign="top"><img src="assets/ascii-portrait.svg" alt="ZeroDay-Labz ASCII portrait" /></td>
+<td valign="top"><img src="assets/info-card.svg" alt="ZeroDay-Labz info card" /></td>
+</tr>
+</table>
+</div>
 
-## &nbsp;⚙️&nbsp; Production
+## &nbsp;🧩&nbsp; Projects
+
+### Production
 
 <table>
 
@@ -117,7 +108,7 @@ A soundboard you fill by drag and drop. Sound files, folders, `.zip` packs, and 
 
 </table>
 
-## &nbsp;🔬&nbsp; Research
+### Research
 
 <table>
 
