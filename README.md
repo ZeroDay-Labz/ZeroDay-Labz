@@ -4,41 +4,49 @@
 
 <div align="center">
 
-<img src="assets/logo.png" width="180" alt="ZeroDay-Labz" />
+<img src="assets/logo.png" width="190" alt="ZeroDay-Labz" />
 
 <br/><br/>
 
-<a href="https://ko-fi.com/zerodaylabs">
-  <img alt="Support on Ko-fi" src="https://img.shields.io/badge/Support_the_Work-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white">
+<a href="https://ko-fi.com/J1G72BEMZJ">
+  <img alt="Support ZeroDay-Labz on Ko-fi" src="https://ko-fi.com/img/githubbutton_sm.svg" height="38"/>
 </a>
-<a href="https://github.com/ZeroDay-Labz?tab=repositories&type=source">
-  <img alt="17 public projects" src="https://img.shields.io/badge/17-public_projects-24292e?style=for-the-badge&logo=github&logoColor=white">
-</a>
-<img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
-<img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white">
+
+<br/><br/>
+
+<a href="https://github.com/ZeroDay-Labz?tab=repositories&type=source"><img alt="17 public projects" src="https://img.shields.io/badge/17-public_projects-24292e?style=flat-square&logo=github&logoColor=white"></a>
+<img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
+<img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white">
+<img alt="Wayland" src="https://img.shields.io/badge/Wayland-FFBC00?style=flat-square&logo=wayland&logoColor=black">
+<img alt="PipeWire" src="https://img.shields.io/badge/PipeWire-15A2EC?style=flat-square&logo=pipewire&logoColor=white">
+
+<br/><br/>
+
+<a href="https://github.com/ZeroDay-Labz"><img alt="typing tagline" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1500&color=FF5E5B&center=true&vCenter=true&width=720&lines=understand+how+things+actually+work;build+the+tools+they+should+ship;document+it%2C+ship+it%2C+no+telemetry" /></a>
 
 </div>
 
 <br/>
 
 ```sh
-$ whoami
-───────────────────────────────────────────────────────────────────
-ZeroDay-Labz is an independent studio. I write production Linux
-tools and I do security research. Both ship here.
-
-17 public repos, Rust first, PipeWire / Wayland / KDE native.
-Nothing phones home. No telemetry, no accounts, no license servers.
-
-$ ls ./production/
-linkshot    voice-changer    driftwave    OxideSip    ultimate-soundboard
-Shrike      Re-Code          ferromix2    ZDL-Echo    discord-piper-fedora
-
-$ ls ./research/
-orbi960-research    tegra-fuzz    kryptos-k4    shadowgrav
+echo@zeroday-labz
+───────────────────────────────────────────────────
+                                    OS:         Linux (Fedora, KDE Plasma on Wayland)
+                   _wg@ga_          Shell:      rust
+                _*S@@@@@@$g*_       Packages:   17 public repos
+             y*Dg@R$@@@@@$@@gDa_    Focus:      production tools + security research
+          ,g$g@@A@@@@@@@@@A7R@@$@=_ Runtime:    pipewire, wayland, kde
+      _.gR@@@R@~ W$@@@@@@@F`'@R@@@$ Build:      cargo, ffmpeg, tesseract, bubblewrap
+   _-ga@@@K_g@@.4@$y_Z~` ~TY $@gwH@ Research:   ghidra, gdb, binwalk, rizin
+ -,aB@@@@My@@@@ ,_"`~F~=-.x@ A@@@WH Boundaries: owner-authorized hardware only
+   "4$FF$ M@@@@,``  aggg   `_@@@@E  Telemetry:  none
+    "=2T_@ "F#A#* y ~==F _ =@#@R~.j Accounts:   none
+       ' ~^===  ysF   a  7ay, ==o^T License srv: none
+             a4F~`` y ^y  `~PHa,    Uptime:     since 2026-07-18
+            `~.   :z"  `%    , '    Status:     shipping
+              `'  ''..'. '  ~
+                    `'`
 ```
-
-<br/>
 
 ## &nbsp;⚙️&nbsp; Production
 
@@ -190,62 +198,36 @@ Parallelized O(n²) N body gravity simulator in Rust. Side by side Newton, MOND 
 
 </table>
 
-## &nbsp;📦&nbsp; Also around here
+## &nbsp;🗂️&nbsp; Repository tree
 
-A few smaller things that live in the same ecosystem.
-
-- [discord-piper-fedora](https://github.com/ZeroDay-Labz/discord-piper-fedora), wires Discord TTS to Piper neural voices via Speech Dispatcher on Fedora
-- [ferromix2](https://github.com/ZeroDay-Labz/ferromix2), virtual mixer for PipeWire / WirePlumber
-
-## &nbsp;🗺️&nbsp; Projects at a glance
-
-<table>
-<tr>
-
-<td width="25%" valign="top" align="center">
-
-#### 🎧 Linux audio
-
-[voice-changer](https://github.com/ZeroDay-Labz/voice-changer)<br/>
-[OxideSip](https://github.com/ZeroDay-Labz/OxideSip)<br/>
-[driftwave](https://github.com/ZeroDay-Labz/driftwave)<br/>
-[ultimate-soundboard](https://github.com/ZeroDay-Labz/ultimate-soundboard)<br/>
-[ferromix2](https://github.com/ZeroDay-Labz/ferromix2)<br/>
-[discord-piper-fedora](https://github.com/ZeroDay-Labz/discord-piper-fedora)
-
-</td>
-
-<td width="25%" valign="top" align="center">
-
-#### 🛠️ Dev tools
-
-[linkshot](https://github.com/ZeroDay-Labz/linkshot)<br/>
-[Re-Code](https://github.com/ZeroDay-Labz/Re-Code)
-
-</td>
-
-<td width="25%" valign="top" align="center">
-
-#### 🔐 Security
-
-[Shrike](https://github.com/ZeroDay-Labz/Shrike)<br/>
-[orbi960-research](https://github.com/ZeroDay-Labz/orbi960-research)<br/>
-[tegra-fuzz](https://github.com/ZeroDay-Labz/tegra-fuzz)<br/>
-[ZDL-Echo](https://github.com/ZeroDay-Labz/ZDL-Echo)<br/>
-[kryptos-k4](https://github.com/ZeroDay-Labz/kryptos-k4)
-
-</td>
-
-<td width="25%" valign="top" align="center">
-
-#### 🔬 Experimental
-
-[shadowgrav](https://github.com/ZeroDay-Labz/shadowgrav)
-
-</td>
-
-</tr>
-</table>
+```
+zeroday-labz/
+├── production/
+│   ├── linux-audio/
+│   │   ├── voice-changer          rust   realtime voice changer, PipeWire mic + CLAP
+│   │   ├── OxideSip               rust   SIP softphone with scriptable patchbay
+│   │   ├── driftwave              rust   terminal SoundCloud player
+│   │   ├── ultimate-soundboard    rust   drag-drop soundboard, rips legacy .swf
+│   │   ├── ferromix2              rust   PipeWire / WirePlumber virtual mixer
+│   │   └── discord-piper-fedora   py     Discord TTS via Piper neural voices
+│   └── dev-tools/
+│       ├── linkshot               rust   screenshot + screen recorder + OCR
+│       └── Re-Code                rust   terminal AI coding agent
+│
+└── research/
+    ├── web/
+    │   └── Shrike                 rust   web security testing suite
+    ├── network/
+    │   └── orbi960-research       py     NETGEAR Orbi firmware RE
+    ├── hardware/
+    │   └── tegra-fuzz             py     Nintendo Switch RCM fuzzer
+    ├── telecom/
+    │   └── ZDL-Echo               rust   DTMF / MF / SF signaling
+    ├── cryptography/
+    │   └── kryptos-k4             py     Kryptos K4 attacks
+    └── physics/
+        └── shadowgrav             rust   N-body gravity sim
+```
 
 ## &nbsp;📓&nbsp; Lab notes
 <!--START_SECTION:activity-->
@@ -261,8 +243,41 @@ A few smaller things that live in the same ecosystem.
 </p>
 
 <p align="center">
+  <img alt="Commit activity" src="./profile-summary-cards-output/profile-details.svg"/>
+</p>
+
+<p align="center">
+  <img alt="Productive time" src="./profile-summary-cards-output/productive-time.svg"/>
+  <img alt="Repos per language" src="./profile-summary-cards-output/repos-per-language.svg"/>
+  <img alt="Most commit lang" src="./profile-summary-cards-output/most-commit-language.svg"/>
+  <img alt="Stats" src="./profile-summary-cards-output/stats.svg"/>
+</p>
+
+<p align="center">
   <img alt="3D contribution calendar" src="./profile-3d-contrib/profile-night-rainbow.svg"/>
 </p>
+
+<details>
+<summary><strong>boot log</strong></summary>
+
+```
+[    0.000000] Booting ZeroDay-Labz userland ...
+[    0.012034] Detected target: Linux (kernel >= 6.0), KDE Plasma 6, Wayland
+[    0.018221] Loading module: rustc  ................................. [  OK  ]
+[    0.024418] Loading module: cargo  ................................. [  OK  ]
+[    0.031044] Loading module: pipewire ............................... [  OK  ]
+[    0.037210] Loading module: wayland-client ......................... [  OK  ]
+[    0.044055] Loading module: ghidra .mod.ZERODAY .................... [  OK  ]
+[    0.050981] Loading module: gdb+pwndbg ............................. [  OK  ]
+[    0.057330] Loading module: bubblewrap sandbox ..................... [  OK  ]
+[    0.063417] Mounting /production, /research, /experimental ......... [  OK  ]
+[    0.069842] Starting service: shipping daemon ...................... [  OK  ]
+[    0.076201] Starting service: no-telemetry enforcer ................ [  OK  ]
+[    0.082918] Starting service: coffee-to-commit pipeline ............ [ WAIT ]
+[    0.098004] zeroday-labz login:
+```
+
+</details>
 
 ## &nbsp;🧱&nbsp; Stack
 
@@ -291,8 +306,8 @@ If one of these projects saved you time or you'd like to see the next one land, 
 
 <br/>
 
-<a href="https://ko-fi.com/zerodaylabs">
-  <img alt="Support on Ko-fi" src="https://img.shields.io/badge/Donate_on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white">
+<a href="https://ko-fi.com/J1G72BEMZJ">
+  <img alt="Support ZeroDay-Labz on Ko-fi" src="https://ko-fi.com/img/githubbutton_sm.svg" height="38"/>
 </a>
 
 </div>
