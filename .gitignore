@@ -1,1 +1,2 @@
 # nothing to ignore yet, but keep the file so the repo stays tidy
+__pycache__/
