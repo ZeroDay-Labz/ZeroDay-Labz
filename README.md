@@ -37,6 +37,10 @@
 </table>
 </div>
 
+```
+00000000  2f 2f 20 70 72 6f 6a 65  63 74 73 20 20 20 20 20  |// projects     |
+```
+
 ## &nbsp;🧩&nbsp; Projects
 
 ### Production
@@ -189,6 +193,34 @@ Parallelized O(n²) N body gravity simulator in Rust. Side by side Newton, MOND 
 
 </table>
 
+```
+00000000  2f 2f 20 7a 64 6c 20 2d  2d 68 65 6c 70 20 20 20  |// zdl --help   |
+```
+
+## &nbsp;💻&nbsp; `zdl --help`
+
+<p align="center">
+  <img alt="zdl --help terminal" src="assets/zdl-help.svg" width="90%"/>
+</p>
+
+```
+00000000  2f 2f 20 63 75 72 72 65  6e 74 6c 79 20 72 65 76  |// currently rev|
+00000010  65 72 73 69 6e 67                                 |ersing          |
+```
+
+## &nbsp;🎯&nbsp; Currently reversing
+
+<!--START_SECTION:currently-reversing-->
+> `target`     **[tegra-fuzz](https://github.com/ZeroDay-Labz/tegra-fuzz)**
+> `last touch` 1d ago
+> `status`     active
+<!--END_SECTION:currently-reversing-->
+
+```
+00000000  2f 2f 20 72 65 70 6f 73  69 74 6f 72 79 20 74 72  |// repository tr|
+00000010  65 65                                             |ee              |
+```
+
 ## &nbsp;🗂️&nbsp; Repository tree
 
 ```
@@ -220,10 +252,18 @@ zeroday-labz/
         └── shadowgrav             rust   N-body gravity sim
 ```
 
+```
+00000000  2f 2f 20 6c 61 62 20 6e  6f 74 65 73 20 20 20 20  |// lab notes    |
+```
+
 ## &nbsp;📓&nbsp; Lab notes
 <!--START_SECTION:activity-->
 1. 🗣 Commented on [#1](https://github.com/ZeroDay-Labz/voice-changer/issues/1#issuecomment-6954535912) in [ZeroDay-Labz/voice-changer](https://github.com/ZeroDay-Labz/voice-changer)
 <!--END_SECTION:activity-->
+
+```
+00000000  2f 2f 20 6c 69 76 65 20  73 74 61 74 73 20 20 20  |// live stats   |
+```
 
 ## &nbsp;📊&nbsp; Live stats
 
@@ -248,6 +288,10 @@ zeroday-labz/
   <img alt="3D contribution calendar" src="./profile-3d-contrib/profile-night-rainbow.svg"/>
 </p>
 
+```
+00000000  2f 2f 20 73 74 61 63 6b  20 20 20 20 20 20 20 20  |// stack        |
+```
+
 ## &nbsp;🧱&nbsp; Stack
 
 <p>
@@ -265,7 +309,10 @@ zeroday-labz/
 <img alt="GDB" src="https://img.shields.io/badge/-GDB-A42E2B?style=flat"/>
 </p>
 
----
+```
+00000000  2f 2f 20 73 75 70 70 6f  72 74 20 74 68 65 20 72  |// support the r|
+00000010  65 73 65 61 72 63 68                              |esearch         |
+```
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,33:1D99F3,66:FFBC00,100:FF5E5B&height=140&section=footer&text=support%20the%20research&fontSize=22&fontColor=ffffff&fontAlignY=70&animation=fadeIn" width="100%" alt="Support the work" />
 
