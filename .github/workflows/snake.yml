@@ -26,7 +26,6 @@ jobs:
           outputs: |
             dist/snake.svg
             dist/snake-dark.svg?palette=github-dark
-            dist/snake.gif?color_snake=orange&color_dots=#1f2937,#FFBC00,#FF9800,#FF5E5B,#9f1239
 
       - name: Publish to the output branch
         uses: crazy-max/ghaction-github-pages@v4
