@@ -248,28 +248,6 @@ zeroday-labz/
   <img alt="3D contribution calendar" src="./profile-3d-contrib/profile-night-rainbow.svg"/>
 </p>
 
-<details>
-<summary><strong>boot log</strong></summary>
-
-```
-[    0.000000] Booting ZeroDay-Labz userland ...
-[    0.012034] Detected target: Linux (kernel >= 6.0), KDE Plasma 6, Wayland
-[    0.018221] Loading module: rustc  ................................. [  OK  ]
-[    0.024418] Loading module: cargo  ................................. [  OK  ]
-[    0.031044] Loading module: pipewire ............................... [  OK  ]
-[    0.037210] Loading module: wayland-client ......................... [  OK  ]
-[    0.044055] Loading module: ghidra .mod.ZERODAY .................... [  OK  ]
-[    0.050981] Loading module: gdb+pwndbg ............................. [  OK  ]
-[    0.057330] Loading module: bubblewrap sandbox ..................... [  OK  ]
-[    0.063417] Mounting /production, /research, /experimental ......... [  OK  ]
-[    0.069842] Starting service: shipping daemon ...................... [  OK  ]
-[    0.076201] Starting service: no-telemetry enforcer ................ [  OK  ]
-[    0.082918] Starting service: coffee-to-commit pipeline ............ [ WAIT ]
-[    0.098004] zeroday-labz login:
-```
-
-</details>
-
 ## &nbsp;🧱&nbsp; Stack
 
 <p>
