@@ -199,9 +199,42 @@ $ cd ./zdl-help
 
 ## &nbsp;💻&nbsp; `zdl --help`
 
-<p align="center">
-  <img alt="zdl --help terminal" src="assets/zdl-help.svg" width="90%"/>
-</p>
+<pre>
+<b>$ zdl --help</b>
+
+ZeroDay-Labz utility suite  //  Linux-first dev tools, security research.
+
+<b>USAGE</b>
+    zdl &lt;COMMAND&gt; [OPTIONS]
+
+<b>COMMANDS</b>
+  <b>Production</b>
+    <a href="https://github.com/ZeroDay-Labz/linkshot">linkshot</a>              screenshot, scrolling capture, screen recorder, OCR
+    <a href="https://github.com/ZeroDay-Labz/voice-changer">voice-changer</a>         realtime voice changer, PipeWire mic + CLAP plugin
+    <a href="https://github.com/ZeroDay-Labz/driftwave">driftwave</a>             stream SoundCloud in your terminal
+    <a href="https://github.com/ZeroDay-Labz/OxideSip">oxidesip</a>              SIP softphone with scriptable patchbay
+    <a href="https://github.com/ZeroDay-Labz/Re-Code">recode</a>                terminal-native AI coding agent
+    <a href="https://github.com/ZeroDay-Labz/ultimate-soundboard">soundboard</a>            drag-drop soundboard, imports legacy .swf
+    <a href="https://github.com/ZeroDay-Labz/ferromix2">ferromix</a>              PipeWire / WirePlumber virtual mixer
+    <a href="https://github.com/ZeroDay-Labz/discord-piper-fedora">piperbot</a>              Discord TTS via Piper neural voices
+
+  <b>Research</b>
+    <a href="https://github.com/ZeroDay-Labz/Shrike">shrike</a>                web security testing suite, runs Burp BApps
+    <a href="https://github.com/ZeroDay-Labz/orbi960-research">orbi960</a>               NETGEAR Orbi IPQ807x firmware RE
+    <a href="https://github.com/ZeroDay-Labz/tegra-fuzz">tegrafuzz</a>             Nintendo Switch RCM USB fuzzer
+    <a href="https://github.com/ZeroDay-Labz/kryptos-k4">kryptos</a>               Kryptos K4 cipher attacks
+    <a href="https://github.com/ZeroDay-Labz/ZDL-Echo">zdl-echo</a>              DTMF / MF / SF telecom signaling toolkit
+
+  <b>Experimental</b>
+    <a href="https://github.com/ZeroDay-Labz/shadowgrav">shadowgrav</a>            parallelized N-body gravity simulator
+
+<b>OPTIONS</b>
+    -h, --help            show this message
+    -v, --version         shipping
+        --<a href="https://ko-fi.com/J1G72BEMZJ">ko-fi</a>               support the work  //  ko-fi.com/J1G72BEMZJ
+
+learn more at <a href="https://github.com/ZeroDay-Labz">github.com/ZeroDay-Labz</a>
+</pre>
 
 ```sh
 $ cd ./currently-reversing
