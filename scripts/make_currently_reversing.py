@@ -116,4 +116,7 @@ if __name__ == "__main__":
     repo = sys.argv[1] if len(sys.argv) > 1 else ""
     ago = sys.argv[2] if len(sys.argv) > 2 else ""
     svg = build(repo, ago)
+    out = Path(__file__).resolve().parent.parent / "assets" / "currently-reversing.svg"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(svg, encoding="utf-8")
     sys.stdout.write(svg)

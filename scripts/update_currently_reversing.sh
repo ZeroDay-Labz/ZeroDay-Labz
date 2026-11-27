@@ -71,28 +71,7 @@ echo "version:  $newest_any ($version_ago)"
 
 # ---- regenerate both inline SVGs --------------------------------------------
 
-help_svg=$(python3 -I scripts/make_help_terminal.py "${newest_any:-shipping}" "$version_ago")
-cr_svg=$(python3 -I scripts/make_currently_reversing.py "${newest_research:-}" "${reversing_ago:-}")
-
-export HELP_SVG="$help_svg"
-export CR_SVG="$cr_svg"
-
-# ---- splice into README via markers -----------------------------------------
-
-python3 -I - <<'PY'
-import os, re, pathlib
-p = pathlib.Path("README.md")
-text = p.read_text(encoding="utf-8")
-replacements = [
-    ("ZDL_HELP",  os.environ["HELP_SVG"]),
-    ("CURR_REV",  os.environ["CR_SVG"]),
-]
-for key, new in replacements:
-    pat = re.compile(rf"<!--{key}_START-->.*?<!--{key}_END-->", re.DOTALL)
-    repl = f"<!--{key}_START-->\n{new}\n<!--{key}_END-->"
-    if not pat.search(text):
-        raise SystemExit(f"markers for {key} not found in README.md")
-    text = pat.sub(repl, text)
-p.write_text(text, encoding="utf-8")
-print("README updated")
-PY
+# Regenerate the two SVG files on disk; README references them via <img>.
+python3 -I scripts/make_help_terminal.py "${newest_any:-shipping}" "$version_ago" > /dev/null
+python3 -I scripts/make_currently_reversing.py "${newest_research:-}" "${reversing_ago:-}" > /dev/null
+echo "assets/zdl-help.svg and assets/currently-reversing.svg regenerated"
