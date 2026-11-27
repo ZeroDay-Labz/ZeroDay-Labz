@@ -243,14 +243,14 @@ zeroday-labz/
 </p>
 
 <p align="center">
-  <img alt="Commit activity" src="./profile-summary-cards-output/profile-details.svg"/>
+  <img alt="Profile details" src="./profile-summary-card-output/github_dark/0-profile-details.svg"/>
 </p>
 
 <p align="center">
-  <img alt="Productive time" src="./profile-summary-cards-output/productive-time.svg"/>
-  <img alt="Repos per language" src="./profile-summary-cards-output/repos-per-language.svg"/>
-  <img alt="Most commit lang" src="./profile-summary-cards-output/most-commit-language.svg"/>
-  <img alt="Stats" src="./profile-summary-cards-output/stats.svg"/>
+  <img alt="Productive time" src="./profile-summary-card-output/github_dark/4-productive-time.svg"/>
+  <img alt="Repos per language" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg"/>
+  <img alt="Most commit language" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg"/>
+  <img alt="Stats" src="./profile-summary-card-output/github_dark/3-stats.svg"/>
 </p>
 
 <p align="center">
