@@ -199,7 +199,7 @@ Parallelized O(n²) N body gravity simulator in Rust. Side by side Newton, MOND 
 
 ## &nbsp;📓&nbsp; `$ cd ./lab-notes`
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#1](https://github.com/ZeroDay-Labz/voice-changer/issues/1#issuecomment-6954535912) in [ZeroDay-Labz/voice-changer](https://github.com/ZeroDay-Labz/voice-changer)
+1. 🚀 Published release [Research Desk 0.1.0](https://github.com/ZeroDay-Labz/research-desk/releases/tag/v0.1.0) in [ZeroDay-Labz/research-desk](https://github.com/ZeroDay-Labz/research-desk)
 <!--END_SECTION:activity-->
 
 ## &nbsp;📊&nbsp; `$ cd ./live-stats`
